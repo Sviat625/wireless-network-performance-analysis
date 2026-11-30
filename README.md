@@ -53,5 +53,31 @@ direct performance comparisons.
 
 ## Project Status
 
-Work in progress. Data analysis and Python
-visualizations are planned.
+## Project Status
+
+Data collection, Python analysis, visualization
+and GitHub Actions automation completed.
+
+Further measurements are planned.
+
+## Performance Visualization
+
+The following charts were generated automatically
+using Python, Pandas, Matplotlib and GitHub Actions.
+
+### Download and Upload Speed
+
+![Network Speed](charts/network_speed.png)
+
+### Network Latency
+
+![Network Latency](charts/latency.png)
+
+### Network Jitter
+
+![Network Jitter](charts/jitter.png)
+
+## Automation
+
+GitHub Actions is used to process the measurement
+dataset and automatically generate performance charts.
