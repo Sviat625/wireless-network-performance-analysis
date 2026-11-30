@@ -3,7 +3,7 @@ import matplotlib.pyplot as plt
 from pathlib import Path
 
 # Project directories
-root = Path(file).resolve().parents[1]
+root = Path(__file__).resolve().parents[2]
 charts = root / "charts"
 charts.mkdir(exist_ok=True)
 
